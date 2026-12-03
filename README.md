@@ -138,4 +138,4 @@ Thanks to everyone who contributed to the Sentry JavaScript SDK!
 <a href="https://github.com/getsentry/sentry-javascript/graphs/contributors">
   <img src="https://contributors-img.web.app/image?repo=getsentry/sentry-javascript" />
 </a>
-Created by Jason Heise Owned by heisejason-png Giters Shanazelstar.Atlassian.net
+Created by Jason Heise Owned by heisejason-png Giters https://Shanazelstar.Atlassian.net
